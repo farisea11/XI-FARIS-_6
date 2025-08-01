@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @font-face {
+      font-family: 'Playball';
+      src: url('font/Playball/Playball-Regular.ttf');
+    }
+
+    .Playball {
+      font-family: 'Playball';
+    }
+  </style>
+</head>
+
+<body class="text-white">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full bg-black bg-opacity-50 z-50">
+    <div class="max-w-screen-xl mx-auto flex justify-between items-center px-6 py-4">
+      <img src="image/logo (1).png" alt="Logo" class="h-14" />
+      <nav class="flex gap-6 font-semibold text-white">
+        <a href="#menu" class="hover:underline">MENU</a>
+        <a href="#catering" class="hover:underline">CATERING MENU</a>
+        <a href="#contact" class="hover:underline">CONTACT</a>
+        <a href="#hiring" class="hover:underline">HIRING</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative h-screen bg-cover bg-center" style="background-image: url('image/hero.jpeg');">
+    <!-- Text tengah -->
+    <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+      <h1 class="Playball italic text-[80px] text-amber-100 font-bold leading-none">Pizza</h1>
+      <h2 class="text-4xl md:text-5xl font-bold tracking-wider">DONE RIGHT</h2>
+    </div>
+  </section>
+
+  <!-- Lunch Specials Section -->8
+  <section id="menu" class="min-h-screen bg-white text-black flex items-center justify-center px-6 py-20">
+  <div class="w-full max-w-6xl flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+    
+    <!-- Teks -->
+    <div class="md:w-1/2 text-center md:text-left">
+      <h2 class="text-5xl md:text-6xl text-red-600 Playball mb-6">
+        <span>Lunch</span> <span>Specials</span>
+      </h2>
+
+      <p class="text-lg font-bold mb-1">
+        <span>2 SLICES OF CHEESE PIZZA WITH A DRINK </span>
+        <span class="text-black font-extrabold">$4.60</span>
+      </p>
+      <p class="text-sm text-gray-700 mb-4">
+        <span>+ taxes (toppings are extra)</span><br />
+        <span>Please see menu</span>
+      </p>
+
+      <p class="text-lg font-bold mb-1">
+        <span>1 SLICE OF CHEESE PIZZA WITH A SMALL HOUSE SALAD & A DRINK </span>
+        <span class="text-black font-extrabold">$6.50</span>
+      </p>
+      <p class="text-sm text-gray-700 mb-4">
+        <span>+ taxes (Toppings are extra)</span>
+      </p>
+
+      <p class="text-sm font-semibold text-gray-800 mb-2 uppercase tracking-wide">
+        <span>Available Monday–Saturday 11am–3pm</span>
+      </p>
+
+      <p class="text-red-500 italic font-semibold mb-6 text-lg">
+        <span>Limited time offer.</span>
+      </p>
+
+      <button class="bg-red-600 hover:bg-red-700 text-white font-bold px-6 py-2 rounded transition">
+        <span>ALL SPECIALS</span>
+      </button>
+    </div>
+
+    <!-- Gambar -->
+    <div class="md:w-1/2 flex justify-center">
+      <img src="image/hero.jpeg" alt="Lunch Special" class="w-72 h-72 rounded-full object-cover border-4 border-red-600 shadow-lg" />
+    </div>
+
+  </div>
+</section>
+
+
+  
+
+  <!-- About Section -->
+  <section id="catering" class="relative min-h-screen bg-cover bg-center bg-no-repeat" style="background-image: url('image/about-us.jpeg');">
+  <div class="absolute inset-0 bg-black bg-opacity-70 z-0"></div>
+  <div class="relative z-10 flex items-center justify-center w-full h-full px-6 py-20">
+    <div class="max-w-2xl text-center">
+      <h3 class="text-white text-9xl Playball mb-6">About us</h3>
+      <p class="text-gray-200 leading-relaxed">
+        New York Pizza was changed to 500 Degrees New York Style Pizzeria in early 2016. 
+        The change was made to separate ourselves from other pizzerias in the area. 
+        Customer satisfaction is very important to us. We strive to provide our customers with the best food and service possible.
+         One thing you'll come to appreciate is the quality of ingredients we use in our restaurant.
+      </p>
+    </div>
+  </div>
+  
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="hours" class="py-20 bg-white text-center">
+  <h3 class="text-5xl font-bold text-red-600 Playball mb-40">Hours</h3>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-6 text-gray-800">
+    <div>
+      <p class="uppercase text-sm font-semibold">Monday – Thursday</p>
+      <p class="text-xl font-bold">11AM – 9PM</p>
+    </div>
+    <div>
+      <p class="uppercase text-sm font-semibold">Friday</p>
+      <p class="text-xl font-bold">11AM – 11PM</p>
+    </div>
+    <div>
+      <p class="uppercase text-sm font-semibold">Saturday</p>
+      <p class="text-xl font-bold">11AM – 10PM</p>
+    </div>
+    <div>
+      <p class="uppercase text-sm font-semibold">Sunday</p>
+      <p class="text-xl font-bold">CLOSED</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Hiring Section -->
+  <!-- Section: Follow Us -->
+<section id="follow" class="bg-cover bg-center bg-no-repeat py-20 text-black text-center" style="background-image: url('image/follow-us.jpeg');">
+  <h3 class="text-5xl Playball mb-2">Follow Us</h3>
+  <p class="text-xl font-light mb-10">#500degreespizzeria</p>
+  <div class="flex justify-center gap-10 mb-16">
+    <a href="#" class="bg-white text-black w-14 h-14 rounded-full flex items-center justify-center text-2xl hover:bg-gray-300 transition">f</a>
+    <a href="#" class="bg-white text-black w-14 h-14 rounded-full flex items-center justify-center text-2xl hover:bg-gray-300 transition">📸</a>
+    <a href="#" class="bg-white text-black w-14 h-14 rounded-full flex items-center justify-center text-2xl hover:bg-gray-300 transition">★</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-red-600 text-white text-center py-10 relative">
+  <!-- Lengkungan atas -->
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-8 bg-red-600 rounded-t-full z-10"></div>
+
+  <!-- Info Kontak -->
+  <p class="mb-4 text-sm tracking-wide">
+    6037 SOUTH BLVD CHARLOTTE, NC &nbsp; • &nbsp; 704-554-6601 &nbsp; • &nbsp; 704-554-6602
+  </p>
+
+  <!-- Navigasi Footer -->
+  <div class="flex justify-center gap-10 mb-4 font-bold uppercase tracking-widest text-sm">
+    <a href="#home" class="hover:underline">Home</a>
+    <a href="#menu" class="hover:underline">Menu</a>
+    <a href="#catering" class="hover:underline">Catering Menu</a>
+    <a href="#hiring" class="hover:underline">Hiring</a>
+  </div>
+
+  <!-- Copyright -->
+  <p class="text-xs tracking-wide">
+    © 500degreespizzeria 2016 &nbsp; • &nbsp; All rights reserved. &nbsp; • &nbsp; Design by DSKY
+  </p>
+</footer>
+
+
+</body>
+</html>
